@@ -1,6 +1,6 @@
 # Sharo
 
-<img src="images/sharo.webp" alt="Sharo quadruped with orange legs" width="720" />
+<img src="images/sharo.webp" alt="Sharo quadruped with orange legs" width="520" />
 
 Sharo is a modular, 3D-printed quadruped whose feet follow adjustable Bézier curves through each step.
 
